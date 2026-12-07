@@ -7,130 +7,174 @@
 
     <style>
         :root {
-            --verde-politecnico: #00843D;
-            --verde-oscuro: #006B32;
-            --verde-claro: #E8F5EE;
-            --gris-oscuro: #263238;
-            --gris: #607D8B;
-            --blanco: #FFFFFF;
-            --rojo: #C62828;
-        }
+    --amarillo: #FBC02D;
+    --amarillo-suave: #FFFDE7;
+    --amarillo-oscuro: #7F6000;
+    --azul: #1976D2;
+    --azul-suave: #E3F2FD;
+    --rojo: #D32F2F;
+    --rojo-suave: #FFEBEE;
+    --texto: #1E293B;
+    --gris: #64748B;
+    --blanco: #FFFFFF;
+}
 
-        * {
-            box-sizing: border-box;
-        }
+* {
+    box-sizing: border-box;
+}
 
-        body {
-            margin: 0;
-            min-height: 100vh;
-            font-family: "Segoe UI", Arial, sans-serif;
-            background: linear-gradient(
-                135deg,
-                #f4f8f6 0%,
-                #ffffff 50%,
-                #e8f5ee 100%
-            );
-            color: var(--gris-oscuro);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            padding: 30px 15px;
-        }
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(
+        135deg,
+        #fffde7 0%,
+        #ffffff 50%,
+        #ffebee 100%
+    );
+    color: var(--texto);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
 
-        .container {
-            width: 100%;
-            max-width: 750px;
-            background: var(--blanco);
-            border-radius: 18px;
-            padding: 40px;
-            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.10);
-            border-top: 6px solid var(--verde-politecnico);
-        }
+.container {
+    width: 100%;
+    max-width: 750px;
+    background: var(--blanco);
+    border-radius: 18px;
+    padding: 40px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+    border-top: 8px solid var(--amarillo);
+}
 
-        h1 {
-            margin-top: 0;
-            margin-bottom: 25px;
-            color: var(--verde-oscuro);
-            font-size: 30px;
-            line-height: 1.25;
-            text-align: center;
-        }
+h1 {
+    margin-top: 0;
+    margin-bottom: 25px;
+    color: var(--azul);
+    font-size: 30px;
+    line-height: 1.25;
+    text-align: center;
+}
 
-        .instruccion {
-            background: var(--verde-claro);
-            border-left: 5px solid var(--verde-politecnico);
-            padding: 16px 20px;
-            border-radius: 8px;
-            margin-bottom: 25px;
-            font-size: 16px;
-            line-height: 1.5;
-        }
+h1 small {
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--gris);
+}
 
-        .alerta {
-            color: var(--rojo);
-            font-weight: 700;
-        }
+.instruccion {
+    background: var(--amarillo-suave);
+    border-left: 5px solid var(--amarillo);
+    padding: 16px 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    font-size: 16px;
+    line-height: 1.5;
+}
 
-        ul {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-        }
+.alerta {
+    color: var(--rojo);
+    font-weight: 700;
+}
 
-        li {
-            margin: 14px 0;
-        }
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
 
-        a {
-            display: block;
-            padding: 18px 22px;
-            background: var(--blanco);
-            border: 2px solid #d9e5df;
-            border-radius: 12px;
-            text-decoration: none;
-            color: var(--verde-oscuro);
-            font-size: 18px;
-            font-weight: 600;
-            transition: all 0.25s ease;
-        }
+li {
+    margin: 14px 0;
+}
 
-        a:hover {
-            background: var(--verde-politecnico);
-            color: var(--blanco);
-            border-color: var(--verde-politecnico);
-            transform: translateY(-3px);
-            box-shadow: 0 7px 18px rgba(0, 132, 61, 0.25);
-        }
+a {
+    display: block;
+    padding: 18px 22px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
 
-        a:active {
-            transform: translateY(0);
-        }
+/* Botón 1: Amarillo */
+li:nth-child(1) a {
+    background: var(--amarillo-suave);
+    border: 2px solid var(--amarillo);
+    color: var(--amarillo-oscuro);
+}
 
-        .footer {
-            margin-top: 25px;
-            text-align: center;
-            font-size: 13px;
-            color: var(--gris);
-        }
+li:nth-child(1) a:hover {
+    background: var(--amarillo);
+    color: var(--texto);
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(251, 192, 45, 0.35);
+}
 
-        @media (max-width: 600px) {
-            body {
-                padding: 15px;
-            }
+/* Botón 2: Azul */
+li:nth-child(2) a {
+    background: var(--azul-suave);
+    border: 2px solid var(--azul);
+    color: var(--azul);
+}
 
-            .container {
-                padding: 25px 20px;
-            }
+li:nth-child(2) a:hover {
+    background: var(--azul);
+    color: var(--blanco);
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(25, 118, 210, 0.25);
+}
 
-            h1 {
-                font-size: 24px;
-            }
+/* Botón 3: Rojo */
+li:nth-child(3) a {
+    background: var(--rojo-suave);
+    border: 2px solid var(--rojo);
+    color: var(--rojo);
+}
 
-            a {
-                font-size: 16px;
-                padding: 16px;
-            }
-        }
+li:nth-child(3) a:hover {
+    background: var(--rojo);
+    color: var(--blanco);
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(211, 47, 47, 0.25);
+}
+
+a:active {
+    transform: translateY(0);
+}
+
+.footer {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 13px;
+    color: var(--gris);
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 25px 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h1 small {
+        font-size: 15px;
+    }
+
+    a {
+        font-size: 16px;
+        padding: 16px;
+    }
+}
     </style>
 </head>
 
@@ -139,7 +183,7 @@
     <main class="container">
 
         <h1>
-            Parcial 1<br>
+            Parcial 2<br>
             <small>Introducción a la Ingeniería en Ciencia de Datos</small>
         </h1>
 
@@ -151,19 +195,19 @@
 
         <ul>
             <li>
-                <a href="https://forms.gle/C82jEZGqfsVgnTZDA">
+                <a href="https://forms.gle/6Sy4S3RmzaSKekaF7">
                     Grupo 64 — 8:00 a. m.
                 </a>
             </li>
 
             <li>
-                <a href="https://forms.gle/fnQ29jhgDXDup8yLA">
+                <a href="https://forms.gle/zNrPSgjaaXgjs3486">
                     Grupo 65 — 4:00 p. m.
                 </a>
             </li>
 
             <li>
-                <a href="https://forms.gle/X59iCmu31DPpDuUd7">
+                <a href="https://forms.gle/okPGRUqwCumetgKB7">
                     Grupo 66 — 6:00 p. m.
                 </a>
             </li>
