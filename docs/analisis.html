@@ -3,10 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Análisis de software - Parcial 1</title>
+    <title>Análisis de software - Parcial 2</title>
 
     <style>
-
         *{
             margin: 0;
             padding: 0;
@@ -16,7 +15,8 @@
         body{
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             min-height: 100vh;
-            background: linear-gradient(135deg, #009240 0%, #25B322 100%);
+            /* Fondo claro y limpio */
+            background: #f4f6f9;
             display: flex;
             justify-content: center;
             align-items: center;
@@ -29,16 +29,18 @@
             max-width: 750px;
             border-radius: 20px;
             overflow: hidden;
-            box-shadow: 0 15px 40px rgba(0,0,0,0.18);
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 12px 30px rgba(0, 86, 210, 0.08);
         }
 
         .header{
-            background: linear-gradient(90deg, #009240, #25B322);
+            background: #ffffff;
             padding: 40px 30px;
             text-align: center;
             position: relative;
         }
 
+        /* Línea de acento amarillo primario */
         .header::after{
             content: "";
             position: absolute;
@@ -46,11 +48,12 @@
             left: 0;
             width: 100%;
             height: 6px;
-            background: #FFD400;
+            background: #FFD600;
         }
 
         .header h1{
-            color: white;
+            /* Azul primario */
+            color: #0056D2;
             font-size: 2.2rem;
             font-weight: 700;
             line-height: 1.3;
@@ -58,12 +61,12 @@
 
         .content{
             padding: 45px 35px;
-            background: #f9fbf8;
+            background: #fafbfc;
         }
 
         .subtitle{
             text-align: center;
-            color: #009240;
+            color: #0056D2;
             font-size: 1.1rem;
             margin-bottom: 35px;
             font-weight: 600;
@@ -82,36 +85,37 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            background: white;
-            border: 2px solid #25B322;
-            color: #006837;
+            background: #ffffff;
+            /* Borde y texto en azul primario */
+            border: 2px solid #0056D2;
+            color: #0056D2;
             padding: 20px;
             border-radius: 14px;
             font-size: 1.1rem;
             font-weight: 600;
             transition: all 0.3s ease;
-            box-shadow: 0 5px 15px rgba(0,146,64,0.08);
+            box-shadow: 0 4px 12px rgba(0, 86, 210, 0.06);
         }
 
         a:hover{
-            background: #009240;
-            color: white;
+            /* Cambio a rojo primario al pasar el cursor */
+            background: blue;
+            color: #ffffff;
             transform: translateY(-4px);
-            border-color: #009240;
-            box-shadow: 0 10px 20px rgba(0,146,64,0.20);
+            border-color: black;
+            box-shadow: 0 10px 20px rgba(217, 30, 42, 0.22);
         }
 
         .footer{
             text-align: center;
             padding: 18px;
             font-size: 0.9rem;
-            background: #f1f5f2;
-            color: #666;
-            border-top: 1px solid #dfe7df;
+            background: #ffffff;
+            color: #5a6577;
+            border-top: 1px solid #e2e8f0;
         }
 
         @media(max-width: 600px){
-
             .header h1{
                 font-size: 1.7rem;
             }
@@ -125,7 +129,6 @@
                 padding: 16px;
             }
         }
-
     </style>
 </head>
 
@@ -134,21 +137,17 @@
     <div class="container">
 
         <div class="header">
-            <h1>Análisis de software<br>Parcial 1</h1>
+            <h1>Análisis de software<br>Parcial 2</h1>
         </div>
 
         <div class="content">
-
             <ul>
-
                 <li>
-                    <a href="https://forms.gle/zXb8WeiBB2QqZQCt6" target="_blank">
+                    <a href="https://forms.gle/TXjy3v9SADJaRbgAA" target="_blank">
                         INGRESAR
                     </a>
                 </li>
-
             </ul>
-
         </div>
 
         <div class="footer">
