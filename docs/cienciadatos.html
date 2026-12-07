@@ -7,15 +7,19 @@
 
     <style>
         :root {
-    --amarillo: #FBC02D;
-    --amarillo-suave: #FFFDE7;
-    --amarillo-oscuro: #7F6000;
-    --azul: #1976D2;
-    --azul-suave: #E3F2FD;
-    --rojo: #D32F2F;
-    --rojo-suave: #FFEBEE;
+    /* Colores Corporativos Politécnico Colombiano Jaime Isaza Cadavid */
+    --verde-poli: #196844;          /* Verde institucional principal */
+    --verde-poli-oscuro: #0F472D;   /* Verde bosque para hover y títulos */
+    --verde-poli-medio: #28875B;    /* Verde secundario */
+    --verde-poli-suave: #EBF5F0;    /* Fondo suave institucional */
+    --dorado-poli: #F5B800;         /* Dorado/Amarillo del escudo */
+    --dorado-suave: #FFFBEB;        /* Fondo claro para avisos */
+    --dorado-oscuro: #785800;       /* Texto legible sobre dorado */
+    --alerta-rojo: #C62828;         /* Rojo sobrio para advertencias */
+    
+    /* Neutros */
     --texto: #1E293B;
-    --gris: #64748B;
+    --gris: #526071;
     --blanco: #FFFFFF;
 }
 
@@ -29,9 +33,9 @@ body {
     font-family: "Segoe UI", Arial, sans-serif;
     background: linear-gradient(
         135deg,
-        #fffde7 0%,
+        #e3f1ea 0%,
         #ffffff 50%,
-        #ffebee 100%
+        #f4f8f6 100%
     );
     color: var(--texto);
     display: flex;
@@ -46,14 +50,15 @@ body {
     background: var(--blanco);
     border-radius: 18px;
     padding: 40px;
-    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
-    border-top: 8px solid var(--amarillo);
+    box-shadow: 0 12px 35px rgba(25, 104, 68, 0.12);
+    border-top: 8px solid var(--verde-poli);
+    border-bottom: 4px solid var(--dorado-poli);
 }
 
 h1 {
     margin-top: 0;
     margin-bottom: 25px;
-    color: var(--azul);
+    color: var(--verde-poli-oscuro);
     font-size: 30px;
     line-height: 1.25;
     text-align: center;
@@ -66,8 +71,8 @@ h1 small {
 }
 
 .instruccion {
-    background: var(--amarillo-suave);
-    border-left: 5px solid var(--amarillo);
+    background: var(--dorado-suave);
+    border-left: 5px solid var(--dorado-poli);
     padding: 16px 20px;
     border-radius: 8px;
     margin-bottom: 25px;
@@ -76,7 +81,7 @@ h1 small {
 }
 
 .alerta {
-    color: var(--rojo);
+    color: var(--alerta-rojo);
     font-weight: 700;
 }
 
@@ -100,46 +105,46 @@ a {
     transition: all 0.25s ease;
 }
 
-/* Botón 1: Amarillo */
+/* Botón 1: Verde Institucional Principal */
 li:nth-child(1) a {
-    background: var(--amarillo-suave);
-    border: 2px solid var(--amarillo);
-    color: var(--amarillo-oscuro);
+    background: var(--verde-poli-suave);
+    border: 2px solid var(--verde-poli);
+    color: var(--verde-poli-oscuro);
 }
 
 li:nth-child(1) a:hover {
-    background: var(--amarillo);
-    color: var(--texto);
+    background: var(--verde-poli);
+    color: var(--blanco);
     transform: translateY(-3px);
-    box-shadow: 0 7px 18px rgba(251, 192, 45, 0.35);
+    box-shadow: 0 7px 18px rgba(25, 104, 68, 0.28);
 }
 
-/* Botón 2: Azul */
+/* Botón 2: Verde Secundario */
 li:nth-child(2) a {
-    background: var(--azul-suave);
-    border: 2px solid var(--azul);
-    color: var(--azul);
+    background: var(--verde-poli-suave);
+    border: 2px solid var(--verde-poli-medio);
+    color: var(--verde-poli);
 }
 
 li:nth-child(2) a:hover {
-    background: var(--azul);
+    background: var(--verde-poli-medio);
     color: var(--blanco);
     transform: translateY(-3px);
-    box-shadow: 0 7px 18px rgba(25, 118, 210, 0.25);
+    box-shadow: 0 7px 18px rgba(40, 135, 91, 0.28);
 }
 
-/* Botón 3: Rojo */
+/* Botón 3: Dorado Institucional */
 li:nth-child(3) a {
-    background: var(--rojo-suave);
-    border: 2px solid var(--rojo);
-    color: var(--rojo);
+    background: var(--verde-poli-suave);
+    border: 2px solid var(--verde-poli-medio);
+    color: var(--verde-poli);
 }
 
 li:nth-child(3) a:hover {
-    background: var(--rojo);
+   background: var(--verde-poli-medio);
     color: var(--blanco);
     transform: translateY(-3px);
-    box-shadow: 0 7px 18px rgba(211, 47, 47, 0.25);
+    box-shadow: 0 7px 18px rgba(40, 135, 91, 0.28);
 }
 
 a:active {
@@ -147,10 +152,13 @@ a:active {
 }
 
 .footer {
-    margin-top: 25px;
+    margin-top: 28px;
+    padding-top: 15px;
+    border-top: 1px solid #e2e8f0;
     text-align: center;
     font-size: 13px;
-    color: var(--gris);
+    font-weight: 600;
+    color: var(--verde-poli);
 }
 
 @media (max-width: 600px) {
